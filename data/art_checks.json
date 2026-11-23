@@ -3566,6 +3566,78 @@
 "best_id": "OP17-114",
 "method": "orb-art-v2"
 },
+"OP18-004_p1": {
+"against": [
+"OP18-004"
+],
+"best": 5,
+"best_id": "OP18-004",
+"method": "orb-art-v2"
+},
+"OP18-029_p1": {
+"against": [
+"OP18-029"
+],
+"best": 7,
+"best_id": "OP18-029",
+"method": "orb-art-v2"
+},
+"OP18-051_p1": {
+"against": [
+"OP18-051"
+],
+"best": 4,
+"best_id": "OP18-051",
+"method": "orb-art-v2"
+},
+"OP18-083_p1": {
+"against": [
+"OP18-083"
+],
+"best": 31,
+"best_id": "OP18-083",
+"method": "orb-art-v2"
+},
+"OP18-088_p1": {
+"against": [
+"OP18-088"
+],
+"best": 15,
+"best_id": "OP18-088",
+"method": "orb-art-v2"
+},
+"OP18-093_p1": {
+"against": [
+"OP18-093"
+],
+"best": 2,
+"best_id": "OP18-093",
+"method": "orb-art-v2"
+},
+"OP18-093_p2": {
+"against": [
+"OP18-093"
+],
+"best": 4,
+"best_id": "OP18-093",
+"method": "orb-art-v2"
+},
+"OP18-096_p1": {
+"against": [
+"OP18-096"
+],
+"best": 4,
+"best_id": "OP18-096",
+"method": "orb-art-v2"
+},
+"OP18-099_p1": {
+"against": [
+"OP18-099"
+],
+"best": 0,
+"best_id": null,
+"method": "orb-art-v2"
+},
 "P-014_p1": {
 "against": [
 "P-014"
